@@ -3,11 +3,7 @@
 This is the reproducible part of an exercise in stubbornness: getting a CB2-era
 UR10 arm working from a mixed CB2/CB3.1 controller setup.
 
-The story version is here:
-
-```text
-https://race-ai.com/resources/ur10-cb2-cb31-controller-retrofit.html
-```
+The story version is here: [The UR10 That Wasn't Supposed to Work](https://race-ai.com/resources/ur10-cb2-cb31-controller-retrofit.html)
 
 TL;DR: I had a CB2-era UR10 arm, a CB3.1 controller chassis, and a CB2
 JM766A masterboard. The CB2 software would boot on the newer controller PC, but
